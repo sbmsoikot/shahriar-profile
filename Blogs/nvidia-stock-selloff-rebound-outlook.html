@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NVIDIA Stock Sell-off: Analysis and Rebound Outlook — Field Notes</title>
+<meta name="description" content="Why NVIDIA fell 50% from its Oct 6 record to the Dec 15 low, why sales are still doubling, the catalysts ahead, and bull, base and bear scenarios to mid-2027.">
+<meta name="author" content="Md. Shahriar Bin Mohsin">
+
+<meta property="og:title" content="NVIDIA Stock Sell-off: Analysis and Rebound Outlook">
+<meta property="og:description" content="NVIDIA halved in ten weeks and $2.3 trillion of market value is still missing. What moved the stock, what the fundamentals say, and what it would take to recover.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://sbmsoikot.github.io/shahriar-profile/Blogs/nvidia-stock-selloff-rebound-outlook.html">
+<meta property="og:image" content="https://sbmsoikot.github.io/shahriar-profile/Blogs/nvidia-selloff-images/banner-share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta property="og:image:alt" content="NVIDIA daily closing price, Oct to Dec 2026: halved in ten weeks from the $239.24 record to a $119.22 low, with each event's one-day move.">
+<meta property="article:published_time" content="2026-12-25">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="NVIDIA Stock Sell-off: Analysis and Rebound Outlook">
+<meta name="twitter:image" content="https://sbmsoikot.github.io/shahriar-profile/Blogs/nvidia-selloff-images/banner-share.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Spline+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#F3EDE3;
+    --paper-2:#FBF8F2;
+    --ink:#17130F;
+    --ink-soft:#473d33;
+    --rust:#BE4A2C;
+    --amber:#D98A2B;
+    --teal:#1E7A64;
+    --slate:#385a7a;
+    --line:#D9CFBE;
+    --line-2:#cbbfa9;
+    --max:880px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'Spline Sans',system-ui,sans-serif;
+    font-size:18px;
+    line-height:1.72;
+    -webkit-font-smoothing:antialiased;
+    background-image:
+      radial-gradient(circle at 12% 8%, rgba(190,74,44,.05), transparent 38%),
+      radial-gradient(circle at 88% 22%, rgba(217,138,43,.06), transparent 40%);
+  }
+  ::selection{background:var(--amber);color:var(--ink);}
+
+  /* ---------- Layout ---------- */
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 24px;}
+
+  /* ---------- Masthead ---------- */
+  header.hero{
+    border-bottom:3px solid var(--ink);
+    padding:46px 0 38px;
+    margin-bottom:6px;
+  }
+  .kicker{
+    font-family:'JetBrains Mono',monospace;
+    font-size:12.5px;letter-spacing:.22em;text-transform:uppercase;
+    color:var(--rust);font-weight:700;margin:0 0 18px;
+    display:flex;gap:14px;align-items:center;flex-wrap:wrap;
+  }
+  .kicker .dot{width:7px;height:7px;border-radius:50%;background:var(--rust);display:inline-block;}
+  .kicker .muted{color:var(--ink-soft);font-weight:500;letter-spacing:.14em;}
+  h1{
+    font-family:'Fraunces',serif;
+    font-weight:600;
+    font-size:clamp(34px,6vw,62px);
+    line-height:1.02;
+    letter-spacing:-.015em;
+    margin:0 0 22px;
+  }
+  h1 em{font-style:italic;color:var(--rust);}
+  .dek{
+    font-size:clamp(18px,2.4vw,22px);
+    color:var(--ink-soft);
+    max-width:48ch;
+    margin:0 0 26px;
+    line-height:1.5;
+  }
+  .byline{
+    display:flex;align-items:center;gap:14px;flex-wrap:wrap;
+    font-size:14.5px;color:var(--ink-soft);
+    border-top:1px solid var(--line);padding-top:20px;
+  }
+  .byline .av{
+    width:42px;height:42px;border-radius:50%;
+    background:linear-gradient(135deg,var(--rust),var(--amber));
+    display:grid;place-items:center;color:#fff;font-weight:700;font-family:'Fraunces',serif;font-size:15px;letter-spacing:-0.3px;
+    flex:none;
+  }
+  .byline b{color:var(--ink);}
+  .byline .sep{color:var(--line-2);}
+
+  /* ---------- Body typography ---------- */
+  main{padding:42px 0 10px;}
+  p{margin:0 0 20px;}
+  main h2{
+    font-family:'Fraunces',serif;font-weight:600;
+    font-size:clamp(26px,3.6vw,38px);line-height:1.1;letter-spacing:-.01em;
+    margin:60px 0 8px;scroll-margin-top:70px;
+  }
+  main h2 .num{
+    font-family:'JetBrains Mono',monospace;font-size:14px;color:var(--rust);
+    display:block;letter-spacing:.18em;margin-bottom:10px;font-weight:700;
+  }
+  main h3{
+    font-family:'Spline Sans',sans-serif;font-weight:700;
+    font-size:21px;margin:38px 0 6px;letter-spacing:-.01em;
+  }
+  main h2 + p, main h3 + p{margin-top:14px;}
+  a{color:var(--rust);text-decoration:none;border-bottom:1.5px solid var(--line-2);transition:border-color .2s;}
+  a:hover{border-color:var(--rust);}
+  strong{font-weight:700;color:var(--ink);}
+  em{font-style:italic;}
+  ol.body-list{margin:0 0 22px;padding-left:24px;}
+  ol.body-list li{margin-bottom:10px;padding-left:4px;}
+  ol.body-list li::marker{font-family:'JetBrains Mono',monospace;color:var(--rust);font-weight:700;font-size:.85em;}
+  .lead-line{
+    border-left:3px solid var(--rust);
+    padding-left:22px;font-size:21px;line-height:1.6;color:var(--ink);
+    font-family:'Fraunces',serif;font-weight:400;font-style:italic;
+    margin:8px 0 30px;
+  }
+
+  /* ---------- Callouts ---------- */
+  .note{
+    background:var(--paper-2);border:1px solid var(--line);
+    border-left:4px solid var(--amber);
+    border-radius:10px;padding:18px 22px;margin:28px 0;font-size:16.5px;line-height:1.62;
+  }
+  .note .tag{
+    font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.16em;
+    text-transform:uppercase;color:var(--amber);font-weight:700;display:block;margin-bottom:6px;
+  }
+  .note.method{border-left-color:var(--teal);}
+  .note.method .tag{color:var(--teal);}
+  .note.gotcha{border-left-color:var(--rust);}
+  .note.gotcha .tag{color:var(--rust);}
+
+  .hero-banner{margin:30px 0 0;}
+
+  /* ---------- Charts ---------- */
+  figure{margin:40px 0;}
+  .chart{
+    background:#fff;border:1px solid var(--line-2);border-radius:14px;overflow:hidden;
+    padding:10px;box-shadow:0 22px 50px -34px rgba(20,15,10,.55);
+  }
+  .chart img{display:block;width:100%;height:auto;}
+  figcaption{
+    font-size:14px;color:var(--ink-soft);margin-top:14px;text-align:center;
+    font-style:italic;font-family:'Fraunces',serif;
+  }
+  figcaption b{font-style:normal;color:var(--rust);font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;}
+
+
+  /* ---------- Chart cards ---------- */
+  .viz{background:var(--paper-2);border:1px solid var(--line);border-radius:16px;padding:24px 26px 18px;margin:42px 0;box-shadow:0 22px 44px -34px rgba(20,15,10,.5);}
+  .viz-eye{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--rust);font-weight:700;}
+  .viz-title{font-family:'Fraunces',serif;font-weight:600;font-size:clamp(20px,2.6vw,25px);line-height:1.2;letter-spacing:-.01em;color:var(--ink);margin:6px 0 4px;}
+  .viz-sub{font-size:14.5px;line-height:1.5;color:var(--ink-soft);margin:0 0 16px;}
+  .viz-legend{display:flex;flex-wrap:wrap;gap:6px 18px;margin:-6px 0 14px;font-size:13px;color:var(--ink-soft);}
+  .viz-legend span{display:inline-flex;align-items:center;gap:7px;}
+  .viz-legend .sw{display:inline-block;width:20px;height:3px;border-radius:2px;}
+  .viz-legend .sw.dash{background:repeating-linear-gradient(90deg,#BE4A2C 0 6px,transparent 6px 10px);}
+  .viz-legend .sw.area{height:12px;background:rgba(46,109,164,.18);border-radius:3px;}
+  .viz-plot{position:relative;min-height:220px;}
+  .viz-tip{position:absolute;left:0;top:0;pointer-events:none;background:var(--ink);color:#efe6d6;font-size:12.5px;line-height:1.5;padding:7px 11px;border-radius:8px;opacity:0;transition:opacity .12s;white-space:nowrap;z-index:3;box-shadow:0 10px 24px -10px rgba(0,0,0,.5);}
+  .viz-tip b{color:#fff;}
+  figcaption.viz-src{font-family:'JetBrains Mono',monospace;font-style:normal;font-size:11px;line-height:1.6;color:var(--ink-soft);text-align:left;margin-top:14px;border-top:1px solid var(--line);padding-top:12px;}
+  .viz-data{margin-top:10px;}
+  .viz-data summary{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--rust);font-weight:700;cursor:pointer;}
+  .viz-data .table-scroll{overflow-x:auto;margin-top:10px;}
+  .viz-data table{border-collapse:collapse;width:100%;font-size:14px;}
+  .viz-data th,.viz-data td{text-align:left;padding:7px 12px;border-bottom:1px solid var(--line);}
+  .viz-data th{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);font-weight:700;}
+  @media (max-width:680px){.viz{padding:18px 14px 14px;margin:34px -6px;}}
+
+  /* ---------- Stat row ---------- */
+  .stat-row{
+    display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin:34px 0 10px;
+  }
+  .stat{
+    background:var(--paper-2);border:1px solid var(--line);border-radius:14px;
+    padding:18px 16px;text-align:center;
+  }
+  .stat .n{font-family:'Fraunces',serif;font-weight:600;font-size:clamp(22px,3.4vw,30px);color:var(--rust);line-height:1;}
+  .stat .l{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);margin-top:8px;display:block;line-height:1.4;}
+  @media (max-width:680px){.stat-row{grid-template-columns:repeat(2,1fr);}}
+
+  /* ---------- TOC ---------- */
+  nav.toc{
+    background:var(--paper-2);border:1px solid var(--line);border-radius:14px;
+    padding:24px 28px;margin:14px 0 8px;
+  }
+  nav.toc .toc-h{
+    font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.18em;
+    text-transform:uppercase;color:var(--rust);font-weight:700;margin-bottom:14px;
+  }
+  nav.toc ol{margin:0;padding:0;list-style:none;counter-reset:toc;
+    columns:2;column-gap:36px;}
+  nav.toc li{counter-increment:toc;margin:0 0 9px;font-size:15px;break-inside:avoid;}
+  nav.toc li a{
+    border:none;color:var(--ink);display:flex;gap:12px;align-items:baseline;
+  }
+  nav.toc li a:hover{color:var(--rust);}
+  nav.toc li a::before{
+    content:counter(toc,decimal-leading-zero);
+    font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--amber);font-weight:700;flex:none;
+  }
+
+  /* ---------- Key takeaways ---------- */
+  .takeaways{
+    background:var(--paper-2);border:2px solid var(--ink);border-radius:16px;padding:28px 30px;margin:36px 0;
+  }
+  .takeaways h3{margin-top:0;}
+  .takeaways ul{margin:0;padding-left:0;list-style:none;}
+  .takeaways li{padding-left:30px;position:relative;margin-bottom:13px;font-size:16px;}
+  .takeaways li::before{
+    content:"→";position:absolute;left:0;color:var(--rust);font-weight:700;font-family:'JetBrains Mono',monospace;
+  }
+
+  .disclaimer{font-size:14.5px;color:var(--ink-soft);font-style:italic;font-family:'Fraunces',serif;line-height:1.6;}
+
+  /* ---------- Footer / CTA ---------- */
+  footer{
+    border-top:3px solid var(--ink);margin-top:64px;padding:46px 0 60px;
+  }
+  .cta{
+    background:linear-gradient(135deg,var(--rust),var(--amber));
+    border-radius:18px;padding:36px;color:#fff;text-align:center;
+  }
+  .cta h3{font-family:'Fraunces',serif;font-size:28px;margin:0 0 12px;color:#fff;}
+  .cta p{color:rgba(255,255,255,.92);margin:0 auto 20px;max-width:48ch;}
+  .cta a.cta-btn{
+    display:inline-flex;align-items:center;gap:9px;background:#fff;color:var(--ink);
+    font-family:'JetBrains Mono',monospace;font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;
+    font-weight:700;padding:13px 24px;border-radius:100px;border:none;transition:transform .18s;
+  }
+  .cta a.cta-btn:hover{transform:translateY(-2px);}
+
+  @media (max-width:680px){
+    body{font-size:17px;}
+    nav.toc ol{columns:1;}
+    .takeaways,.cta{padding:24px 20px;}
+    .chart{padding:4px;}
+  }
+
+  /* ---------- Tables ---------- */
+  .table-scroll{overflow-x:auto;margin:26px 0;-webkit-overflow-scrolling:touch;}
+  main table{border-collapse:collapse;width:100%;font-size:15px;min-width:520px;}
+  main th,main td{text-align:left;padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.55;}
+  main thead th{background:var(--ink);color:var(--paper);font-weight:600;font-size:12.5px;letter-spacing:.04em;border-bottom:none;}
+  main thead th:first-child{border-top-left-radius:9px;}
+  main thead th:last-child{border-top-right-radius:9px;}
+  main tbody tr:nth-child(even){background:rgba(217,138,43,.05);}
+  main tbody td:first-child{font-weight:600;white-space:nowrap;}
+  main table.events td:first-child{white-space:nowrap;}
+  main table.events td:last-child,main table .num-cell{white-space:nowrap;font-family:'JetBrains Mono',monospace;font-size:13.5px;}
+  main td.down{color:var(--rust);font-weight:600;}
+  main td.up{color:var(--teal);font-weight:600;}
+  main tr.key-row td{background:rgba(190,74,44,.08);}
+  .viz-data table{min-width:0;}
+  .viz-data tbody td:first-child{white-space:normal;}
+  .pill{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:2px 9px;border-radius:100px;margin-right:4px;white-space:nowrap;}
+  .pill.low{background:rgba(30,122,100,.12);color:var(--teal);}
+  .pill.med{background:rgba(217,138,43,.16);color:#8a5410;}
+  .pill.high{background:rgba(190,74,44,.13);color:var(--rust);}
+  .pill.pos{background:rgba(46,109,164,.12);color:#2E6DA4;}
+  ol.body-list{padding-left:24px;}
+  ol.body-list li::marker{font-family:'JetBrains Mono',monospace;color:var(--rust);font-weight:700;font-size:.85em;}
+  .two-col{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:24px 0;}
+  .two-col .note{margin:0;}
+  @media (max-width:680px){.two-col{grid-template-columns:1fr;}}
+  .viz-legend .sw.box{width:12px;height:12px;border-radius:3px;}
+  .viz-legend .sw.hatch{width:12px;height:12px;border-radius:3px;border:1.5px solid #BE4A2C;background:repeating-linear-gradient(45deg,rgba(190,74,44,.5) 0 2px,#fff 2px 5px);}
+  @media (max-width:680px){main tbody td:first-child,main table.events td:first-child{white-space:normal;min-width:84px;} main table{font-size:14px;}}
+  details.sources{margin:36px 0 10px;border-top:1px solid var(--line);padding-top:18px;}
+  details.sources summary{font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--rust);font-weight:700;cursor:pointer;}
+  details.sources p,details.sources li{font-size:14.5px;line-height:1.6;}
+  details.sources ul{padding-left:20px;}
+  details.sources li{margin-bottom:6px;}
+</style>
+</head>
+<body>
+
+<!-- ===== SITE NAV ===== -->
+<nav style="position:sticky;top:0;z-index:999;background:rgba(243,237,227,.96);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid #D9CFBE;display:flex;align-items:center;justify-content:space-between;padding:13px 28px;font-family:'Spline Sans',system-ui,sans-serif;" role="navigation" aria-label="Site navigation">
+  <a href="../index.html" style="font-family:'Fraunces',Georgia,serif;font-size:19px;font-weight:500;color:#17130F;text-decoration:none;border:none;letter-spacing:-.025em;">SBM<span style="color:#BE4A2C;">.</span></a>
+  <div style="display:flex;align-items:center;gap:24px;">
+    <a href="../index.html" style="font-size:13.5px;font-weight:500;color:#473d33;text-decoration:none;border:none;">← Home</a>
+    <a href="../index.html#notebook" style="font-size:13.5px;font-weight:500;color:#473d33;text-decoration:none;border:none;">All Writing</a>
+    <a href="../index.html#connect" style="font-size:13px;font-weight:500;color:#473d33;text-decoration:none;border:none;">Connect</a>
+  </div>
+</nav>
+
+<!-- ===== MASTHEAD ===== -->
+<header class="hero">
+  <div class="wrap">
+    <p class="kicker">
+      <span class="dot"></span> Field Notes · Market Analysis
+      <span class="muted">— Semiconductors · AI Infrastructure · Risk</span>
+    </p>
+    <h1>NVIDIA Stock Sell-off: <em>Analysis and Rebound Outlook</em></h1>
+    <p class="dek">From a record $239.24 on Oct 6 to $119.22 on Dec 15: what drove NVIDIA's 50% fall, why the business is still doubling, and what it would take for the stock to recover.</p>
+    <div class="byline">
+      <span class="av">SBM</span>
+      <span>By <b>Shahriar Bin Mohsin</b></span>
+      <span class="sep">·</span><span>~13 min read</span>
+      <span class="sep">·</span><span>December 25, 2026</span>
+    </div>
+    <figure class="hero-banner">
+      <div class="chart"><img src="nvidia-selloff-images/price-chart.png" alt="NVIDIA daily closing price, Oct 2 to Dec 24, 2026: from a record close of $239.24 on Oct 6 to a low of $119.22 on Dec 15, then $141.83 on Dec 24, with each event's one-day move annotated" width="1344" height="908"></div>
+      <figcaption class="viz-src">Daily closes Oct 2 – Dec 24, 2026 from NVIDIA investor relations, Gotrade, 24/7 Wall St. and StockTitan. Oct 12 and Oct 28 are worked out from reported daily changes; Oct 7–8 are not shown. 200-day average from Arthora Labs.</figcaption>
+    </figure>
+  </div>
+</header>
+
+<div class="wrap">
+  <nav class="toc">
+    <div class="toc-h">In this analysis</div>
+    <ol>
+      <li><a href="#bottom-line">Bottom line</a></li>
+      <li><a href="#the-fall">The fall in numbers</a></li>
+      <li><a href="#what-moved">What moved the stock</a></li>
+      <li><a href="#huang">Huang's return</a></li>
+      <li><a href="#dec-15">Dec 15: half the value gone</a></li>
+      <li><a href="#export-bill">The chip export bill</a></li>
+      <li><a href="#fundamentals">Fundamentals vs price</a></li>
+      <li><a href="#history">What history says</a></li>
+      <li><a href="#catalysts">Catalysts ahead</a></li>
+      <li><a href="#scenarios">Scenarios to mid-2027</a></li>
+      <li><a href="#levels">Price levels to watch</a></li>
+      <li><a href="#change-view">What would change this view</a></li>
+    </ol>
+  </nav>
+</div>
+
+<main class="wrap">
+
+  <div class="stat-row">
+    <div class="stat"><div class="n">$141.83</div><span class="l">Close<br>Dec 24</span></div>
+    <div class="stat"><div class="n">−50.2%</div><span class="l">Record to<br>Dec 15 low</span></div>
+    <div class="stat"><div class="n">+19%</div><span class="l">Off the<br>low</span></div>
+    <div class="stat"><div class="n">~$2.3T</div><span class="l">Market value<br>still missing</span></div>
+    <div class="stat"><div class="n">~8.5x</div><span class="l">Next year's<br>earnings</span></div>
+  </div>
+
+  <h2 id="bottom-line"><span class="num">01 / BOTTOM LINE</span>Bottom line</h2>
+
+  <p>NVIDIA closed at <strong>$141.83 on Dec 24, 2026</strong>. That is 19% above its Dec 15 low of $119.22, but still 41% below the Oct 6 record of $239.24. About $2.3 trillion of market value is still missing.</p>
+
+  <p>The sell-off has changed character. It began as a sector-wide worry about AI spending. Since November it has been mostly about trust in NVIDIA itself: its CEO, its controls and where its chips end up. Jensen Huang's return on Nov 23 brought a record one-day gain in dollar value, and three weeks later all of it was gone.</p>
+
+  <p class="lead-line">The business is still growing fast. Revenue rose 103% last quarter, and the stock trades at about 8.5 times next year's expected earnings. A lasting rebound needs the investigations to narrow, not just another strong quarter.</p>
+
+  <p><strong>My probability estimates.</strong> These are my judgment from the evidence below, not a forecast.</p>
+
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th>Outcome</th><th>Chance</th></tr></thead>
+      <tbody>
+        <tr><td>Closes above $165.05 (the Huang-return close) by end of March 2027</td><td class="num-cell">~45%</td></tr>
+        <tr><td>New record close above $239.24 by end of 2027</td><td class="num-cell">~20%</td></tr>
+        <tr><td>Closes above ~$198 (200-day average) by end of March 2027</td><td class="num-cell">~15%</td></tr>
+        <tr><td>Closes below the $119.22 low by end of March 2027</td><td class="num-cell">~35%</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>The first two tests are Trump's signature on the chip export bill, due around Jan 1, and the <strong>Feb 24 earnings report</strong>.</p>
+
+  <h2 id="the-fall"><span class="num">02 / THE FALL</span>The fall in numbers</h2>
+
+  <p>The chart at the top of this page tracks every close from Oct 2 to Dec 24, with each event's one-day move. From Oct 6 to Dec 15 the stock fell 50.2%; from Dec 15 to Dec 24 it rose 19.0%.</p>
+
+  <p>The chip sector explains part of this, but not most of it. From Oct 6 to Dec 15, NVIDIA fell 50% while the <a href="https://www.mexc.com/learn/article/why-nvidia-stock-fell-50-percent-december-2026" target="_blank" rel="noopener">PHLX Semiconductor Index fell about 33%</a>. The 17-point gap is a rough measure of the damage specific to NVIDIA.</p>
+
+  <h2 id="what-moved"><span class="num">03 / EVENTS</span>What moved the stock, Nov 5 to Dec 24</h2>
+
+  <p>The first leg down, in October and early November, hit every AI chip stock. Investors doubted AI spending and how it was financed, the Fed was raising rates, and the midterms raised the odds of tighter data-centre rules. From Nov 8 the news was mostly about NVIDIA.</p>
+
+  <div class="table-scroll">
+    <table class="events">
+      <thead><tr><th>Date</th><th>Event</th><th>NVDA that day</th></tr></thead>
+      <tbody>
+        <tr><td>Nov 5</td><td>Post-election rout in AI stocks</td><td class="down">−9.3% to $181.60</td></tr>
+        <tr><td>Nov 8–9</td><td>Board opens an investigation of Huang over his relationship with a former executive of Megaspeed, a customer</td><td class="down">−4.3% to $178.67</td></tr>
+        <tr><td>Nov 12</td><td><a href="https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvidiaannouncesceotransiti.htm" target="_blank" rel="noopener">Huang's resignation announced</a>; CFO Colette Kress becomes interim CEO</td><td class="down">−4.3% to $166.19</td></tr>
+        <tr><td>Nov 16</td><td>New US licence rule for <a href="https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-november-17-2026/" target="_blank" rel="noopener">advanced chips going to five more countries</a></td><td class="down">−4.1% to $156.14</td></tr>
+        <tr><td>Nov 18</td><td>First session after record Q3 results; <a href="https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-november-19-2026/" target="_blank" rel="noopener">an early gain fades</a> on succession worries</td><td class="down">−2.9% to $150.96</td></tr>
+        <tr><td>Nov 20</td><td><a href="https://aistockwire.com/blog/nvidia-nvda-stock-falls-14-percent-sec-accounting-probe-november-2026" target="_blank" rel="noopener">Reuters reports an SEC accounting inquiry</a></td><td class="down">−14.0% to $125.53</td></tr>
+        <tr><td>Nov 23</td><td><a href="https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm" target="_blank" rel="noopener">Board reinstates Huang</a></td><td class="up">+31.5% to $165.05</td></tr>
+        <tr><td>Dec 4</td><td>Day after Huang's Senate testimony; <a href="https://www.axios.com/2026/12/04/nvidia-jensen-huang-scrutiny-stock" target="_blank" rel="noopener">report that the 10-Q will be late</a></td><td class="down">−7.8% to $138.81</td></tr>
+        <tr><td>Dec 7</td><td>First session after NVIDIA <a href="https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-december-8-2026/" target="_blank" rel="noopener">discloses material weaknesses</a> in its controls</td><td class="down">−5.7% to $130.87</td></tr>
+        <tr><td>Dec 10</td><td>Late 10-Q warns of <a href="https://kalkine.com/news/artificial-intelligence/nvidia-nasdaqnvda-sheds-ground-on-the-day-huang-faces-a-classified-house-hearing" target="_blank" rel="noopener">possible export fines</a>; closed House hearing; broad sell-off a day after a Fed hike</td><td class="down">−5.5% to $125.57</td></tr>
+        <tr><td>Dec 15</td><td><a href="https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-december-16-2026/" target="_blank" rel="noopener">Reuters reports a halt</a> in shipments of four China-approved chips</td><td class="down">−3.6% to $119.22</td></tr>
+        <tr><td>Dec 17</td><td>Commerce Secretary Lutnick tells the Senate <a href="https://finance.yahoo.com/technology/ai/articles/nvidia-shares-jump-nearly-12-113444483.html" target="_blank" rel="noopener">Huang should not be indicted</a></td><td class="up">+11.8% to $137.77</td></tr>
+        <tr><td>Dec 22</td><td>First session after Congress passes the chip export bill; S&amp;P cuts NVIDIA's credit rating</td><td class="down">−4.6% to $134.93</td></tr>
+        <tr><td>Dec 23</td><td>Trump hints at a veto; <a href="https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-december-24-2026/" target="_blank" rel="noopener">SpaceX reported to be buying $250 billion of chips</a></td><td class="up">+4.4% to $140.81</td></tr>
+        <tr><td>Dec 24</td><td>Trump says he will sign the bill</td><td class="up">+0.7% to $141.83</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="huang"><span class="num">04 / LEADERSHIP</span>Huang's return: a record gain that lasted three weeks</h2>
+
+  <p>The board reversed itself in 11 days. On the Nov 17 earnings call, chair Harvey Jones said it did not intend to bring Huang back. On Nov 22 it voted unanimously to do so, citing input from senior US officials that he posed no national security risk.</p>
+
+  <p><strong>The market's verdict was immediate.</strong> The stock rose 31.5%, its best day since 2003, and added about $950 billion, <a href="https://admiralmarkets.com/analytics/traders-blog/why-is-nvidia-stock-up-jensen-huang-reinstated-ceo" target="_blank" rel="noopener">the largest one-day gain in value for any company</a>. <a href="https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-november-24-2026/" target="_blank" rel="noopener">Short covering and unwound hedges</a> added to the move. By Dec 14 the stock closed at $123.62, below where it stood before he came back.</p>
+
+  <p>His return ended the succession question but left three others open:</p>
+
+  <ul class="body-list">
+    <li><strong>Export compliance.</strong> Huang told senators on Dec 3 that he believes computers with NVIDIA chips <a href="https://finance.yahoo.com/markets/stocks/articles/nvidia-shares-fall-almost-9-155100618.html" target="_blank" rel="noopener">are being smuggled into China</a>. The company is reviewing deliveries to one customer in Taiwan. It says fines are "reasonably possible" and could be material.</li>
+    <li><strong>Internal controls.</strong> The <a href="https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm" target="_blank" rel="noopener">10-Q</a> says senior managers failed to report relationships as company policy requires. NVIDIA says this caused no misstatement in its accounts. S&amp;P still <a href="https://aa.com.tr/en/economy/sp-cuts-nvidia-s-credit-rating-over-governance-concerns-potential-export-control-violations/4167717" target="_blank" rel="noopener">cut its rating to AA− from AA</a>, with a negative outlook.</li>
+    <li><strong>The board's independence.</strong> A <a href="https://finance.yahoo.com/technology/article/letter-raises-questions-about-when-nvidia-board-decided-to-bring-back-jensen-huang-as-ceo-215251935.html" target="_blank" rel="noopener">letter to Senator Cory Booker</a> shows directors were talking to the Trump administration from Nov 12, the day the resignation was announced. Senators now want the board to testify.</li>
+  </ul>
+
+  <div class="note gotcha">
+    <span class="tag">Still under investigation</span>
+    The SEC, the Justice Department, the Commerce Department and several states are investigating. No public finding of wrongdoing has been made, and Huang has not been charged.
+  </div>
+
+  <h2 id="dec-15"><span class="num">05 / THE LOW</span>Dec 15: half the value gone</h2>
+
+  <p>The one-day fall on Dec 15 was only 3.6%. What made the day a milestone was the total: 50.2% below the record after 49 trading sessions, and the lowest close since May 2025. The worst single day of this slide was Nov 20, at 14.0%, and the worst on record is still Nov 16, 2018, at 18.8%.</p>
+
+  <p>Three pressures met that day:</p>
+
+  <ol class="body-list">
+    <li><strong>China supply.</strong> Reuters reported that NVIDIA had paused four chips it is still allowed to sell to China, with no reason given. AMD and Broadcom rose the same day, so investors read it as NVIDIA's problem.</li>
+    <li><strong>Broken support.</strong> Analysts had marked <a href="https://finance.yahoo.com/markets/article/nvidia-stock-falls-2-stock-hits-new-2026-low-as-headwinds-mount-162034358.html" target="_blank" rel="noopener">$125 as the key level</a>, and the stock had closed below it the day before.</li>
+    <li><strong>Lower targets.</strong> Bank of America had cut its target to $180 from $280 on Dec 14, and <a href="https://aistockwire.com/blog/nvidia-nvda-price-targets-cut-wells-fargo-bofa-citi-december-2026" target="_blank" rel="noopener">Evercore ISI to $151 from $184</a>.</li>
+  </ol>
+
+  <p>The rebound came two days later. Lutnick told the Senate Banking Committee he did not believe Huang knew of the suspected smuggling. AMD rose 11.6% that day too, so much of the jump was relief across the sector.</p>
+
+  <h2 id="export-bill"><span class="num">06 / POLICY</span>The chip export bill: small direct hit, larger indirect risk</h2>
+
+  <p>On Dec 24 Trump said he will sign the Export Controls Modernization Act, telling NBC it <a href="https://axios.com/2026/12/24/trump-chip-export-control-veto-nvidia" target="_blank" rel="noopener">"can cause lots of problems but I'm going to sign it"</a>. Two days earlier he had warned that it could start a trade war. It <a href="https://finance.biggo.com/news/12ec5d0c-2de6-4e4a-bec1-33cee9732d3a" target="_blank" rel="noopener">passed the Senate by unanimous consent on Dec 20 and the House 331–0 on Dec 21</a>. I found no report that he had signed it as of Dec 25.</p>
+
+  <p>The main provisions, from <a href="https://letsdatascience.com/news/congress-passes-chip-export-controls-as-nvidias-china-share-e61154c7" target="_blank" rel="noopener">Let's Data Science</a> and <a href="https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know" target="_blank" rel="noopener">Al Jazeera</a>:</p>
+
+  <ul class="body-list">
+    <li>Bans exports of the most advanced AI chips to China and other countries of concern for at least 18 months.</li>
+    <li>Gives Congress 15 days' notice before licences are approved for less powerful chips.</li>
+    <li>Requires location tracking on exported chips and prompt reports of any diversion.</li>
+    <li>Raises penalties to $1.2 million from $300,000 and doubles the time limit for prosecution to 10 years.</li>
+  </ul>
+
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th>Channel</th><th>Likely effect on NVIDIA</th><th>My read</th></tr></thead>
+      <tbody>
+        <tr><td>China data-centre sales</td><td>H200 shipments have already stopped, and the $130B guide assumes no data-centre compute revenue from China</td><td><span class="pill low">Small</span></td></tr>
+        <tr><td>Other China sales</td><td>China and Hong Kong brought in $11.05B in Q3, 9.5% of revenue, and only $2.4B of that was data-centre Hopper chips (the H200 family)</td><td><span class="pill med">Medium</span> the rest is not clearly excluded from guidance</td></tr>
+        <tr><td>Southeast Asia</td><td>Licences are already required for five more countries, and tracking makes indirect sales harder</td><td><span class="pill med">Medium</span></td></tr>
+        <tr><td>Chinese retaliation</td><td>Beijing promises "resolute countermeasures"; a six-month trade-truce extension was agreed on Dec 23</td><td><span class="pill high">Low odds, high impact</span></td></tr>
+        <tr><td>Certainty</td><td>Clear rules and tracking could ease the smuggling worry over time</td><td><span class="pill pos">Mildly positive</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>The stock has barely had time to react. Chip stocks hit session lows on Trump's comment and then recovered, and NVIDIA slipped <a href="https://finance.yahoo.com/markets/article/trump-says-he-will-sign-sweeping-ai-chips-export-bill-report-183342997.html" target="_blank" rel="noopener">about 0.7% after hours</a>. Monday, Dec 28 is the first full session after the news. NVIDIA is also changing how it sells: it plans to <a href="https://finance.yahoo.com/news/nvidia-ceo-huang-details-compliance-150538359.html" target="_blank" rel="noopener">keep ownership of some chips and rent them out</a>, so it can track them.</p>
+
+  <h2 id="fundamentals"><span class="num">07 / FUNDAMENTALS</span>Fundamentals vs price: sales are still doubling</h2>
+
+  <figure class="viz" id="fig-revenue">
+    <div class="viz-head">
+      <span class="viz-eye">Fig. 2 · Revenue</span>
+      <div class="viz-title">Revenue doubled again while the stock halved</div>
+      <p class="viz-sub">Quarterly revenue, US$ billions. Q3 FY27 was up 103% on Q3 FY26. Q4 FY27 is company guidance (±3%) and includes an extra week.</p>
+      <div class="viz-legend"><span><i class="sw box" style="background:#B7AD9F"></i>Reported</span><span><i class="sw box" style="background:#BE4A2C"></i>Latest quarter</span><span><i class="sw box hatch"></i>Guidance</span></div>
+    </div>
+    <div class="viz-plot" data-chart="revenue"><noscript><img src="nvidia-selloff-images/revenue.png" alt="NVIDIA quarterly revenue chart" style="width:100%"></noscript></div>
+    <figcaption class="viz-src">Source: NVIDIA quarterly releases (SEC filings). Q1 FY26 is approximate. NVIDIA's fiscal year ends in late January.</figcaption>
+    <details class="viz-data"><summary>View data</summary><div class="table-scroll"><table><thead><tr><th>Quarter</th><th>Months</th><th>Revenue</th></tr></thead><tbody><tr><td>Q1 FY26</td><td>Feb–Apr 2025</td><td>$44.1B</td></tr><tr><td>Q2 FY26</td><td>May–Jul 2025</td><td>$46.7B</td></tr><tr><td>Q3 FY26</td><td>Aug–Oct 2025</td><td>$57.0B</td></tr><tr><td>Q4 FY26</td><td>Nov 2025–Jan 2026</td><td>$68.1B</td></tr><tr><td>Q1 FY27</td><td>Feb–Apr 2026</td><td>$81.6B</td></tr><tr><td>Q2 FY27</td><td>May–Jul 2026</td><td>$96.2B</td></tr><tr><td>Q3 FY27</td><td>Aug–Oct 2026</td><td>$115.8B</td></tr><tr><td>Q4 FY27</td><td>Nov 2026–Jan 2027</td><td>$130.0B guide (±3%)</td></tr></tbody></table></div></details>
+  </figure>
+
+  <p>Q3 FY27 (Aug–Oct 2026) beat the $108B guide by nearly $8B. <a href="https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000088/q3fy27pr.htm" target="_blank" rel="noopener">Data-centre revenue was $107.6B, up 110%</a>, with a 74.9% gross margin. Management also raised its FY28 (calendar 2027) growth forecast <a href="https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-down-2026-buy-174001878.html" target="_blank" rel="noopener">to 75% from 70%</a>.</p>
+
+  <p><strong>The stock is priced for bad news.</strong> At $141.83 it trades at about 15 times trailing earnings. On the mid-December consensus of <a href="https://finance.yahoo.com/markets/stocks/articles/harsh-nvidia-heart-attack-per-155439913.html" target="_blank" rel="noopener">$16.64 a share for FY28</a>, it trades at about 8.5 times. If those estimates were cut in half, the multiple would be about 17.</p>
+
+  <div class="takeaways">
+    <h3>Four things in the numbers deserve watching</h3>
+    <ul>
+      <li><strong>Margins.</strong> The Q4 guide is 71–72%, down from about 75%.</li>
+      <li><strong>Commitments.</strong> Supply and capacity commitments reached $390B at quarter end. If customers delay projects, NVIDIA carries the cost.</li>
+      <li><strong>Cash collection.</strong> Receivables rose about 29% in the quarter while revenue grew 20%, partly because some customers get longer to pay.</li>
+      <li><strong>Estimates.</strong> Citi and Evercore have started cutting their 2028 earnings forecasts, by about 10% and 15%.</li>
+    </ul>
+  </div>
+
+  <h2 id="history"><span class="num">08 / HISTORY</span>What history says about the rebound</h2>
+
+  <figure class="viz" id="fig-history">
+    <div class="viz-head">
+      <span class="viz-eye">Fig. 3 · Past drawdowns</span>
+      <div class="viz-title">At 50%, this is NVIDIA's deepest fall since 2022, even with sales growing</div>
+      <p class="viz-sub">Drops of 19% or more since 2018. In the four growth-era drops, a new closing high came 2.2 months after the low, on average.</p>
+      <div class="viz-legend"><span><i class="sw box" style="background:#2E6DA4"></i>Revenue still growing</span><span><i class="sw box" style="background:#B7AD9F"></i>Revenue falling (2018 crypto glut, 2022 inventory bust)</span><span><i class="sw box hatch"></i>Now</span></div>
+    </div>
+    <div class="viz-plot" data-chart="history"><noscript><img src="nvidia-selloff-images/drawdowns.png" alt="NVIDIA past drawdowns chart" style="width:100%"></noscript></div>
+    <figcaption class="viz-src">2026 episodes from Admiral Markets, FinanceMagnates, KuCoin, 24/7 Wall St. and NVIDIA closing prices. The 2018, 2021–22, 2024 and 2025 figures are approximate, from historical split-adjusted closes.</figcaption>
+    <details class="viz-data"><summary>View data</summary><div class="table-scroll"><table><thead><tr><th>Episode</th><th>Period</th><th>Fall</th><th>Low to new record</th></tr></thead><tbody><tr><td>2018 crypto bust</td><td>Oct–Dec 2018</td><td>−56%</td><td>~14 months</td></tr><tr><td>2021–22 bear market</td><td>Nov 2021–Oct 2022</td><td>−66%</td><td>~7 months</td></tr><tr><td>Summer 2024 pullback</td><td>Jun–Aug 2024</td><td>−27%</td><td>~2.2 months</td></tr><tr><td>DeepSeek + tariffs</td><td>Jan–Apr 2025</td><td>−37%</td><td>~2.7 months</td></tr><tr><td>AI-bubble scare</td><td>Oct 2025–Mar 2026</td><td>−20%</td><td>~1.5 months</td></tr><tr><td>Mid-2026 pullback</td><td>May–Jul 2026</td><td>−19%</td><td>~2.3 months</td></tr><tr><td>Now</td><td>Oct 6–Dec 15, 2026</td><td>−50%</td><td>Low so far: Dec 15</td></tr></tbody></table></div></details>
+  </figure>
+
+  <p>This drop fits neither past pattern. Sales are growing, as in the four quick recoveries since 2024, but none of those falls went deeper than 37%. The two that passed 50% took 7 to 14 months from the low to a new record.</p>
+
+  <p>The arithmetic is harder too. From $141.83, the stock must rise 69% to reach its record. After a 25% fall, it needs only 33%.</p>
+
+  <p>A longer count points to patience. One investor's tally since 1999 found <a href="https://finance.yahoo.com/markets/stocks/articles/nvidia-down-45-high-finally-155034748.html" target="_blank" rel="noopener">10 earlier falls of 45% or more</a>. In all 10 the stock closed lower again within a year, and in seven it fell another 20% or more. In six it was higher a year later. That tally comes from a Reddit post, so treat it as a rough guide.</p>
+
+  <h2 id="catalysts"><span class="num">09 / CALENDAR</span>What decides the timing: catalysts ahead</h2>
+
+  <p>Washington sets the calendar until late February. Earnings can confirm demand, but only the investigations can settle the trust question.</p>
+
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th>When</th><th>Event</th><th>What to look for</th></tr></thead>
+      <tbody>
+        <tr><td>28 Dec 2026</td><td>First full session after Trump's pledge to sign</td><td>Whether the stock holds above $135, its Dec 22 close</td></tr>
+        <tr><td>Around Jan 1–2</td><td>Deadline to sign or veto the export bill (reports differ on the day)</td><td>The signing, and China's response</td></tr>
+        <tr><td>January</td><td>New Congress seated</td><td>Senator Warren <a href="https://cnttrading.substack.com/p/daily-market-2026-12-03" target="_blank" rel="noopener">has said she will recall Huang</a> once Democrats take control</td></tr>
+        <tr><td>27 Jan 2027</td><td><a href="https://www.advisorperspectives.com/dshort/updates/2026/12/09/feds-interest-rate-decision-december-9-2026" target="_blank" rel="noopener">Fed decision</a></td><td>Rates rose to 4.00–4.25% on Dec 9, and officials project two more hikes in 2027</td></tr>
+        <tr><td>By 29 Jan 2027</td><td><a href="https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/" target="_blank" rel="noopener">Senate request for NVIDIA's board</a> and general counsel to testify</td><td>Who decided to bring Huang back, and why; subpoenas if they refuse</td></tr>
+        <tr><td>Date not set</td><td>Possible indictment of former Megaspeed executive Alice Huang, which Lutnick expects "very soon"</td><td>Whether NVIDIA or its staff are named</td></tr>
+        <tr><td>Date not set</td><td>Board investigation findings</td><td>Clearance would be the biggest upside catalyst; a second CEO exit the biggest downside one</td></tr>
+        <tr class="key-row"><td>24 Feb 2027</td><td><a href="https://247wallst.com/investing/2026/12/25/an-nvidia-director-sold-1-39-billion-of-stock-in-2026-and-his-timing-was-nearly-perfect/" target="_blank" rel="noopener">Q4 FY27 results</a> (Nov 2026–Jan 2027)</td><td>Revenue vs the $130B guide; margin at 71–72%; the FY28 growth plan; progress on controls</td></tr>
+        <tr><td>H1 2027</td><td>Hugging Face deal close</td><td>Four senators have asked the Justice Department to <a href="https://thebostonreport.com/2026/12/24/senators-nvidia-hugging-face-doj/" target="_blank" rel="noopener">scrutinise the $12.9B purchase</a></td></tr>
+        <tr><td>10 Jul 2027</td><td>US–China trade truce expires</td><td>Renewal or retaliation</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="scenarios"><span class="num">10 / SCENARIOS</span>Scenarios to mid-2027</h2>
+
+  <figure class="viz" id="fig-scenarios">
+    <div class="viz-head">
+      <span class="viz-eye">Fig. 4 · Scenarios</span>
+      <div class="viz-title">Most likely by mid-2027: a volatile range, not a new high</div>
+      <p class="viz-sub">Price range at the end of June 2027 by scenario (my estimates). Dot = midpoint. The probability-weighted midpoint is about $153, roughly 8% above the Dec 24 close.</p>
+    </div>
+    <div class="viz-plot" data-chart="scenarios"><noscript><img src="nvidia-selloff-images/scenarios.png" alt="NVIDIA scenario ranges chart" style="width:100%"></noscript></div>
+    <figcaption class="viz-src">Scenario ranges and probabilities are my judgment. Reference levels from NVIDIA closing prices and Arthora Labs (200-day average, Dec 24).</figcaption>
+    <details class="viz-data"><summary>View data</summary><div class="table-scroll"><table><thead><tr><th>Scenario</th><th>Chance</th><th>Range, end of June 2027</th></tr></thead><tbody><tr><td>Bull</td><td>25%</td><td>$185–230</td></tr><tr><td>Base</td><td>45%</td><td>$125–185</td></tr><tr><td>Bear</td><td>30%</td><td>$85–125</td></tr><tr><td>Probability-weighted midpoint</td><td>—</td><td>~$153</td></tr></tbody></table></div></details>
+  </figure>
+
+  <div class="table-scroll">
+    <table class="scen">
+      <thead><tr><th>Scenario</th><th>Chance</th><th>What has to happen</th><th>When it gets back to the $239 high</th></tr></thead>
+      <tbody>
+        <tr><td><span class="pill pos">Bull</span></td><td class="num-cell">~25%</td><td>The board probe clears Huang; no charges against NVIDIA; February results beat $130B with margins holding; China's response is mild</td><td>Late 2027</td></tr>
+        <tr><td><span class="pill med">Base</span></td><td class="num-cell">~45%</td><td>Strong sales, but hearings and probes run through spring; a fine is possible but affordable; the Fed hikes again</td><td>2028</td></tr>
+        <tr><td><span class="pill high">Bear</span></td><td class="num-cell">~30%</td><td>Charges or a large export penalty; Huang leaves again; big customers cut 2027 spending; earnings estimates fall</td><td>2029 or later</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p><strong>How I got here.</strong> The low valuation limits the downside if estimates hold, which is why 70% of outcomes end above $125. I set the bull case below the bear case because bad news has more ways to arrive: at least four sets of investigators, a new Congress and a possible trade dispute. The gains of Nov 23 and Dec 17 also show how fast good news is priced in, and how easily it can reverse.</p>
+
+  <div class="note method">
+    <span class="tag">How the Nov 9 estimates held up</span>
+    The Nov 9 edition of this report gave a 25% chance of a fall below $164.27 before any rebound. The stock closed below that level four days later. It put the bear-case range for year-end at $150–170, and the stock is now below even that. The report underweighted the risk of Huang leaving and did not foresee the control failures. The ranges here are wider for that reason.
+  </div>
+
+  <p><strong>Practical read.</strong> The stock has moved 5% or more on nine days since Nov 5, so position size matters more than entry point. Short-term traders face headline risk that no chart will flag. Long-term holders have growth and valuation on their side, but should be ready for a retest of the low.</p>
+
+  <h2 id="levels"><span class="num">11 / LEVELS</span>Price levels to watch</h2>
+
+  <div class="table-scroll">
+    <table class="levels">
+      <thead><tr><th>Level</th><th>Why it matters</th></tr></thead>
+      <tbody>
+        <tr><td>$239.24</td><td>Record close (Oct 6). A close above it ends the drawdown</td></tr>
+        <tr><td>~$198</td><td><a href="https://www.arthoralabs.com/stocks/nasdaq-nvda" target="_blank" rel="noopener">200-day average</a>. A close above it would signal a real recovery</td></tr>
+        <tr><td>~$167</td><td>50-day average, just above the $165.05 close on the day Huang returned. The first serious test</td></tr>
+        <tr class="key-row"><td>$141.83</td><td>Dec 24 close</td></tr>
+        <tr><td>~$125</td><td>Old support, and the Nov 20 close ($125.53)</td></tr>
+        <tr><td>$119.22</td><td>2026 closing low (Dec 15); the intraday low is $118.25. Losing it opens the bear scenario</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="change-view"><span class="num">12 / TRIGGERS</span>What would change this view</h2>
+
+  <div class="two-col">
+    <div class="note method">
+      <span class="tag">More bullish</span>
+      The board investigation closes without findings against Huang; NVIDIA fixes its control weaknesses in the next annual report; February guidance beats estimates with margins above 72%; China's response to the bill is symbolic.
+    </div>
+    <div class="note gotcha">
+      <span class="tag">More bearish</span>
+      Charges against NVIDIA or its executives; a restatement of past accounts; a large cloud customer cuts its 2027 spending; China restricts supplies or purchases; FY28 earnings estimates start falling quickly.
+    </div>
+  </div>
+
+  <p class="disclaimer">This is research for your own decision-making, not financial advice. I am not a financial adviser. The probabilities are my judgment from the public information below and could be wrong. Several events rest on press reports that NVIDIA or the agencies have not confirmed. Consider your time horizon and position size, and consult a licensed adviser before trading.</p>
+
+  <details class="sources">
+    <summary>Sources</summary>
+    <p>Sources for events after Nov 9 are linked where they are used. Daily closes for December come from <a href="https://investor.nvidia.com/stock-info/stock-quote-and-chart/default.aspx" target="_blank" rel="noopener">NVIDIA investor relations</a>, as shown in search results on Dec 25. The list below covers October to Nov 9.</p>
+    <ul>
+      <li><a href="https://www.investing.com/news/stock-market-news/why-is-nvidia-stock-sliding-today-93CH-5010884" target="_blank" rel="noopener">Investing.com: Why is NVIDIA stock sliding today? (Nov 9)</a></li>
+      <li><a href="https://finance.yahoo.com/markets/stocks/articles/nvidia-shares-drop-co-investigates-131519038.html" target="_blank" rel="noopener">Yahoo Finance: Nvidia shares drop after company investigates whether CEO was target of foreign intelligence effort</a></li>
+      <li><a href="https://finance.yahoo.com/markets/live/stock-market-today-monday-november-9-dow-sp-500-nasdaq-nvidia-090535419.html" target="_blank" rel="noopener">Yahoo Finance live: Stock market today, Nov 9</a></li>
+      <li><a href="https://www.bloomberg.com/news/articles/2026-11-09/nvidia-shares-dip-on-robinhood-as-huang-affair-spurs-board-probe" target="_blank" rel="noopener">Bloomberg: Nvidia shares drop after CEO Huang's affair triggers board probe</a></li>
+      <li><a href="https://www.nbcnews.com/business/markets/nvidia-stock-falls-probe-ceos-relationship-chinese-spy-rcna608290" target="_blank" rel="noopener">NBC News: Nvidia falls amid probe into CEO relationship</a></li>
+      <li><a href="https://www.stocktitan.net/articles/stock-market-today-live-november-9-2026" target="_blank" rel="noopener">StockTitan: Stock market today, Nov 9</a> and <a href="https://www.stocktitan.net/articles/stock-market-today-live-november-6-2026" target="_blank" rel="noopener">Nov 6</a></li>
+      <li><a href="https://247wallst.com/investing/2026/11/07/nvidia-is-worth-1-3-trillion-less-after-its-5th-straight-losing-week/" target="_blank" rel="noopener">24/7 Wall St.: Nvidia is worth $1.3 trillion less after its 5th straight losing week</a></li>
+      <li><a href="https://www.wbtv.com/2026/11/05/brutal-sell-off-ai-stocks-sends-wall-street-reeling-sp-500-sees-worst-day-since-2025-liberation-day-tariffs/" target="_blank" rel="noopener">AP via WBTV: Brutal sell-off for AI stocks, Nov 5</a></li>
+      <li><a href="https://finance.yahoo.com/markets/live/stock-market-today-friday-november-6-dow-sp-500-nasdaq-jobs-report-earnings-135953863.html" target="_blank" rel="noopener">Yahoo Finance live: Stock market today, Nov 6</a></li>
+      <li><a href="https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-oversold-setup-key-150936116.html" target="_blank" rel="noopener">Investing.com via Yahoo: Nvidia stock oversold setup, key levels after a 9% drop</a></li>
+      <li><a href="https://www.trefis.com/stock/nvda/articles/623357/what-sent-nvidia-stock-lower/2026-11-06" target="_blank" rel="noopener">Trefis: What sent NVIDIA stock lower?</a></li>
+      <li><a href="https://www.heygotrade.com/en/us-stock/nvda/" target="_blank" rel="noopener">Gotrade daily NVDA reports, Oct 13 – Nov 6, 2026</a> (daily closes, valuation, analyst targets)</li>
+      <li><a href="https://rivkin.com.au/?p=37534" target="_blank" rel="noopener">Rivkin: NVIDIA Q2 FY27 results summary</a> and <a href="https://www.webull.com/blog/304-Nvidia-Q2-FY2027-Earnings-Beats-Revenue-EPS-Estimates-Guides-Q3-to-108B" target="_blank" rel="noopener">Webull: Q2 FY27 earnings</a></li>
+      <li><a href="https://www.xtb.com/ae-en/market-analysis/news-and-research/nvidia-shares-react-to-solid-earnings-report-and-stonger-guidance-what-s-next-for-the-ai-giant" target="_blank" rel="noopener">XTB: Nvidia reaction to Q2 FY27 and FY28 growth guidance</a></li>
+      <li><a href="https://letsdatascience.com/news/doj-reportedly-opens-inquiry-into-nvidias-hugging-face-acqui-b6f36063" target="_blank" rel="noopener">Let's Data Science: DOJ inquiry into Hugging Face deal</a></li>
+      <li><a href="https://biz.heraldcorp.com/article/10876130" target="_blank" rel="noopener">Herald Corp: Fed raises rates for first time since 2023</a></li>
+      <li><a href="https://www.gurufocus.com/news/9186081/nvidia-nvda-shares-drop-amid-ceo-espionage-link-raising-ai-sector-concerns" target="_blank" rel="noopener">GuruFocus: NVDA shares drop amid CEO espionage link</a></li>
+      <li><a href="https://247wallst.com/investing/2026/09/22/nvidia-price-prediction-wall-street-and-our-model-finally-agree/" target="_blank" rel="noopener">24/7 Wall St.: Nvidia price prediction (FY28 EPS consensus)</a></li>
+      <li><a href="https://www.nasdaq.com/articles/could-ai-chip-stock-make-major-comeback-end-year" target="_blank" rel="noopener">Nasdaq/Motley Fool: December rallies</a></li>
+      <li><a href="https://admiralmarkets.com/de/wissen/articles/shares/nvidia-aktie" target="_blank" rel="noopener">Admiral Markets: 2026 low and record close dates</a> and <a href="https://www.financemagnates.com/trending/how-high-can-nvidia-stock-go-after-hitting-a-record-near-240/" target="_blank" rel="noopener">FinanceMagnates: July 2026 low</a></li>
+    </ul>
+  </details>
+
+</main>
+
+<!-- ===================== REACTIONS + COMMENTS ===================== -->
+<section style="border-top:1px solid var(--line);padding:48px 0 0;">
+  <div class="wrap">
+    <p style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--rust);font-weight:700;margin-bottom:18px;">Reactions</p>
+    <div class="reactions" data-post="nvidia-selloff" style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:48px;"></div>
+
+    <p style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--rust);font-weight:700;margin-bottom:16px;">Discussion</p>
+    <script src="https://giscus.app/client.js"
+      data-repo="sbmsoikot/shahriar-profile"
+      data-repo-id="R_kgDOSwqlqA"
+      data-category="Comments"
+      data-category-id="DIC_kwDOSwqlqM4C-hnl"
+      data-mapping="pathname"
+      data-strict="0"
+      data-reactions-enabled="0"
+      data-emit-metadata="0"
+      data-input-position="bottom"
+      data-theme="light"
+      data-lang="en"
+      crossorigin="anonymous"
+      async>
+    </script>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer>
+  <div class="wrap">
+    <div class="cta">
+      <h3>Different read on NVIDIA?</h3>
+      <p>These probabilities are my judgment and could be wrong. If you see the evidence differently, I'd like to hear it in the discussion above or directly.</p>
+      <a href="../index.html#connect" class="cta-btn">Get in touch →</a>
+    </div>
+    <p style="text-align:center;margin-top:24px;"><a href="../index.html" style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft);border-bottom:1px solid var(--line-2);padding-bottom:2px;">← Back to sbmsoikot.github.io</a></p>
+  </div>
+</footer>
+
+<style>
+  .rxn-btn{display:flex;align-items:center;gap:5px;background:var(--paper-2);border:1px solid var(--line);border-radius:100px;padding:6px 13px;cursor:pointer;font-size:13px;transition:all .15s;color:var(--ink-soft);font-family:'JetBrains Mono',monospace;user-select:none;}
+  .rxn-btn:hover{border-color:var(--rust);background:rgba(190,74,44,.07);color:var(--rust);}
+  .rxn-btn.on{border-color:var(--rust);background:rgba(190,74,44,.1);color:var(--rust);}
+  .rxn-btn.pop{animation:rxnPop .28s cubic-bezier(.22,.68,0,1.2);}
+  @keyframes rxnPop{0%{transform:scale(1)}45%{transform:scale(1.32)}100%{transform:scale(1)}}
+  .rxn-emoji{font-size:15px;line-height:1;}.rxn-n{font-size:12px;font-weight:700;min-width:8px;}
+</style>
+<script src="../js/nvda-charts.js" defer></script>
+<script type="module">
+  import { initReactions } from '../js/reactions.js';
+  document.querySelectorAll('.reactions[data-post]').forEach(el => initReactions(el));
+</script>
+
+</body>
+</html>
